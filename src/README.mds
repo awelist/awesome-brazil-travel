@@ -1,41 +1,89 @@
-doc "Awesome Name" {
+doc "Awesome Brazil Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Brazil, covering official portals, transport, region guides, national parks, and remote work resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Brazil is a vibrant South American destination spanning the Amazon rainforest basin, tropical Atlantic coastlines, colonial historic towns, and major metropolitan cultural centers. This list is intended for biodiversity researchers, cultural travelers, beach explorers, and music enthusiasts.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official portals, entry requirements, e-Visa information, and climate monitoring for Brazil.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Visit Brazil (Embratur)](https://visitbrasil.com/en/) - Official tourism portal for Brazil offering destination advice, cultural itineraries, and practical planning tips.
+    | - [e-Visa Brazil (VFS Global Portal)](https://brazil.vfsevisa.com/) - Official electronic visa application portal for foreign travelers requiring e-Visas.
+    | - [Ministry of Tourism (Ministério do Turismo)](https://www.gov.br/turismo/pt-br) - Official federal ministry portal providing tourism regulations and national travel sector statistics.
+    | - [ICMBio - Chico Mendes Institute](https://www.gov.br/icmbio/pt-br) - Federal agency overseeing conservation units and national parks, including entry information and trail advisories.
+    | - [INMET Weather (Instituto Nacional de Meteorologia)](https://portal.inmet.gov.br/) - Official national meteorological agency monitoring forecasts and regional weather alerts across Brazil.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating intercity buses, domestic flights, and urban transit systems throughout Brazil.
+    |
+    | - [ClickBus](https://www.clickbus.com.br/) - Major online ticket platform for booking long-distance intercity buses across Brazil.
+    | - [BuscaÔnibus](https://www.buscaonibus.com.br/) - Search engine to compare routes, schedules, and bus companies serving national routes.
+    | - [LATAM Airlines Brazil](https://www.latamairlines.com/br/pt) - Flag carrier offering extensive domestic flight networks linking capital cities and regional hubs.
+    | - [GOL Linhas Aéreas](https://www.voegol.com.br/en) - Major domestic airline providing comprehensive coverage across major metropolitan areas.
+    | - [Azul Brazilian Airlines](https://www.voeazul.com.br/br/pt/home) - Regional airline specializing in routes servicing secondary and smaller regional airports.
+  }
+
+  section "Destinations & Regions" {
+    section "Rio de Janeiro & Southeast" {
+      | - [Visit.Rio](https://visit.rio/) - Official tourism guide for Rio de Janeiro, detailing beach safety, neighborhood cultural sights, and event schedules.
+      | - [MetrôRio](https://www.metrorio.com.br/) - Official metro operator website for route maps, ticketing details, and operating hours in Rio de Janeiro.
+    }
+
+    section "São Paulo" {
+      | - [Visite São Paulo](https://visitesaopaulo.com/) - Comprehensive tourist guide for exploring São Paulo's gastronomy, art museums, and neighborhood circuits.
+      | - [Metro SP](https://www.metro.sp.gov.br/) - Official subway network map and service updates for São Paulo.
+    }
+
+    section "Northeast & Bahian Coast" {
+      | - [Salvador da Bahia Tourism](https://salvadordabahia.com/) - Visitor resource highlighting the Pelourinho, Afro-Brazilian heritage routes, and coastal beaches.
+      | - [Turismo Pernambuco](https://www.turismo.pe.gov.br/) - Travel guide covering Recife, historic Olinda, and the Fernando de Noronha archipelago.
+    }
+
+    section "Amazon & North" {
+      | - [Visit Amazonas](https://www.amazonas.am.gov.br/) - Official provincial portal for ecotourism, riverboat trips, and Manaus city itineraries.
+    }
+
+    section "South & Pantanal" {
+      | - [Viaje Paraná](https://www.viajeparana.com/) - Regional travel portal covering Curitiba, regional eco-tours, and the Iguaçu National Park.
+      | - [Iguaçu National Park Official Guide](https://cataratasdoiguacu.com.br/) - Visitor portal for exploring the Brazilian side of the Iguaçu Falls, trail bookings, and park operating hours.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers and remote professionals taking advantage of Brazil's digital nomad options.
+    |
+    | - [Digital Nomad Visa (Ministério da Justiça)](https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/visto-temporario-vitem/vitem-xiv-nomade-digital) - Official Ministry of Foreign Affairs requirements for obtaining the Temporary Visa XIV for remote workers.
+    | - [Pipa Digital Nomad Village](https://nomadpipa.com/) - Community initiative located in Pipa, Rio Grande do Norte, providing housing and networking events for remote workers.
+  }
+
+  section "Safety & Cultural Etiquette" {
+    | Practical advice on health precautions, local safety protocols, and cultural context.
+    |
+    | - [ANVISA Health Requirements](https://www.gov.br/anvisa/pt-br) - National Health Surveillance Agency outlining vaccination recommendations (such as Yellow Fever) for entry.
+    | - [Disque 190 (Emergency Services)](https://www.gov.br/pt-br) - Direct helpline number for the Military Police (Polícia Militar) for urgent safety assistance across all Brazilian states.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +94,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
