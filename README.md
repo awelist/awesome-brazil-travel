@@ -1,16 +1,17 @@
-# Awesome Brazil Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+# Awesome Brazil Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
+[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
+[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of resources for traveling in Brazil, covering official portals, transport, region guides, national parks, and remote work resources.
 
 Brazil is a vibrant South American destination spanning the Amazon rainforest basin, tropical Atlantic coastlines, colonial historic towns, and major metropolitan cultural centers. This list is intended for biodiversity researchers, cultural travelers, beach explorers, and music enthusiasts.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Contents
 
@@ -90,12 +91,12 @@ Practical advice on health precautions, local safety protocols, and cultural con
 
 ## Related Awesome Lists
 
-- [awesome-travel](https://github.com/brandonhimpfen/awesome-travel)
-- [awesome-argentina-travel](https://github.com/brandonhimpfen/awesome-argentina-travel)
-- [awesome-australia-travel](https://github.com/brandonhimpfen/awesome-australia-travel)
-- [awesome-chile-travel](https://github.com/brandonhimpfen/awesome-chile-travel)
-- [awesome-peru-travel](https://github.com/brandonhimpfen/awesome-peru-travel)
-- [awesome-uruguay-travel](https://github.com/brandonhimpfen/awesome-uruguay-travel)
+- [awesome-travel](https://github.com/awelist/awesome-travel)
+- [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+- [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+- [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+- [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+- [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   
 ## Contribute
 
@@ -105,4 +106,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
